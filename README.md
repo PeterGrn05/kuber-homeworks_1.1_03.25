@@ -62,15 +62,36 @@
 ### Задание 1. Установка MicroK8S
 
 1. Установить MicroK8S на локальную машину или на удалённую виртуальную машину.
+
+![alt text](img/image1.png)
+
 2. Установить dashboard.
+
+![alt text](img/image2.png)
+
 3. Сгенерировать сертификат для подключения к внешнему ip-адресу.
+
+![alt text](img/image3.png)
+
+
 
 ------
 
 ### Задание 2. Установка и настройка локального kubectl
 1. Установить на локальную машину kubectl.
+
+![alt text](img/image4.png)
+
 2. Настроить локально подключение к кластеру.
+
+![alt text](img/image5.png)
+
+![alt text](img/image6.png)
+
 3. Подключиться к дашборду с помощью port-forward.
+
+
+![alt text](img/image7.png)
 
 ------
 
